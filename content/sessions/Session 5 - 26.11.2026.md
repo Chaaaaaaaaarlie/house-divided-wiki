@@ -147,3 +147,4 @@ Dann kommt aus dem benachbarten Bereich, in dem sich Kaelen aufhält, Unruhe auf
 - [[Session 4 - 05.11.2026]]
 - [[Raventree]]
 - [[Raventree-Anwesen untersuchen (Gefahren und Vermisste)]]
+- [[Session 6 - 10.12.2026]] (nächste Session)

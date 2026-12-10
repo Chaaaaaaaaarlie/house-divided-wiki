@@ -17,11 +17,15 @@ related:
   - "[[Byscillas elfischer Abgesandter]]"
   - "[[Verschwundene Schwester der Apothekerin Bock]]"
   - "[[Verschlossenes Buch im Arbeitszimmer]]"
+  - "[[Spiegelwesen (Raventree)]]"
+  - "[[Gefangene in den Spiegeln des Wintergartens]]"
+  - "[[Testament finden]]"
 sources:
   - "[[Session 1 - 17.09.2026]]"
   - "[[Session 3 - 15.10.2026]]"
   - "[[Session 4 - 05.11.2026]]"
   - "[[Session 5 - 26.11.2026]]"
+  - "[[Session 6 - 10.12.2026]]"
 ---
 
 # Raventree-Anwesen untersuchen (Gefahren und Vermisste)
@@ -42,6 +46,8 @@ sources:
 - Über den eingestürzten Westflur erreicht die Gruppe das Obergeschoss: Spuren früherer Sucher an Doppeltüren, Wand und Vitrine, verwüstete Herrengemächer, ein besiegter [[Gelber Schleim (Raventree)|gelber Schleim]] im Waschraum und ein unberührtes Arbeitszimmer mit einem verschlossenen Buch (siehe [[Verschlossenes Buch im Arbeitszimmer]]). Die Session endet mit Unruhe im Bereich neben dem Arbeitszimmer, wo sich [[Kaelen]] aufhält.
 - Neue Vermisste außerhalb der Katastrophennacht: die Schwester der Apothekerin Bock, verschwunden vor fast vier Jahren nahe einem See nördlich des Anwesens; die Apothekerin sah im Garten nachts blaue Augen (siehe [[Verschwundene Schwester der Apothekerin Bock]]).
 
+- In [[Session 6 - 10.12.2026]] klärt sich die Unruhe bei Kaelen: ein [[Spiegelwesen (Raventree)|Spiegelwesen]] aus der Wand. Im magisch erhaltenen Gemach von [[Darius Danos|Darius]] findet die Gruppe sein Forschungsbuch über Portale und ein „Sanktum", das **Testament**, einen Brief an Usk sowie zahlreiche Wertgegenstände. In der Ankleidekammer versucht ein Spiegelwesen in Pryces Gestalt, Yasheira in einen Spiegel zu ziehen. Über eine Wendeltreppe erreicht die Gruppe das Dachgeschoss: Im Wintergarten scheinen eine Frau und ein Kind in einem Ring aus Spiegeln gefangen, bewacht von einem sehr gefährlichen Spiegelwesen; die Gruppe muss fliehen (siehe [[Gefangene in den Spiegeln des Wintergartens]]).
+
 ## Hypothesen
 
 - Die Gefahr steht vermutlich im Zusammenhang mit dem dreifachen Erscheinen des Raventree-Baums während der Katastrophe und mit einem möglichen magischen Unfall im Arbeitszimmer von [[Darius Danos]].
@@ -55,9 +61,9 @@ sources:
 - Wo sind die Vermissten (u.a. [[Usk Umberdael]], [[Kryn]])?
 - Was verbirgt sich in der magischen Dunkelheit im Nordwesten?
 - Wer hat sich in der Gästesuite verbarrikadiert, und was ist aus diesen Leuten geworden?
-- Was zeigt sich im verrußten Spiegel?
+- Wie lassen sich die Spiegelwesen besiegen, und wer steckt in den Spiegeln des Wintergartens?
+- Wohin führen der Gang hinter der Geheimtür und die Wendeltreppe nach unten?
 - Was weiß der Geist von Perrius Anmatar über die Katastrophennacht – und gibt es weitere Geister im Haus?
-- Was geschieht im Bereich neben dem Arbeitszimmer bei Kaelen?
 - Wann wäre der richtige Zeitpunkt, die Dunkelheit zu durchschreiten?
 - Was sind die blauen Augen im Garten?
 
@@ -67,3 +73,4 @@ sources:
 - [[Raventree]]
 - [[Schicksal von Usk und Kryn klären]]
 - [[Teleportationskreis in Raventree erforschen]]
+- [[Gefangene in den Spiegeln des Wintergartens]]

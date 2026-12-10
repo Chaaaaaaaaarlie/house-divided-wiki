@@ -14,11 +14,14 @@ related:
   - "[[Raventree]]"
   - "[[Gelber Schleim (Raventree)]]"
   - "[[Verschlossenes Buch im Arbeitszimmer]]"
+  - "[[Spiegelwesen (Raventree)]]"
+  - "[[Gefangene in den Spiegeln des Wintergartens]]"
 sources:
   - "[[Session 1 - 17.09.2026]]"
   - "[[Session 3 - 15.10.2026]]"
   - "[[Session 4 - 05.11.2026]]"
   - "[[Session 5 - 26.11.2026]]"
+  - "[[Session 6 - 10.12.2026]]"
 ---
 
 # Kaelen
@@ -37,9 +40,12 @@ In [[Session 4 - 05.11.2026]] wendet sich Percival vor dem verrußten Spiegel in
 
 In [[Session 5 - 26.11.2026]] vernichtet er im Obergeschoss von Raventree den [[Gelber Schleim (Raventree)|gelben Schleim]], indem er Licht in die Masse dringen lässt, das sich darin ausbreitet. Kurz darauf kommt aus dem Bereich neben dem Arbeitszimmer, in dem er sich aufhält, Unruhe auf – was dort geschieht, ist zum Ende der Session offen.
 
+In [[Session 6 - 10.12.2026]] löst sich die Unruhe auf: Ein [[Spiegelwesen (Raventree)|Spiegelwesen]] bricht aus der Wand und fährt ihm mit Klauen über den Leib; er prügelt es mit seinem per *Shillelagh* verzauberten Stab zu Brei und gibt danach offen zu, kurz Angst gehabt zu haben. Im Gemach des Hausherrn erkennt er die Inhalte des Kabinetts als gewöhnliche Trank- und Zauberkomponenten, bemerkt wie Vellara Nips' verräterisches Grinsen und legt im Kampf in der Ankleidekammer elementare Blitzkraft auf Yasheiras Klinge. Im Wintergarten im Dachgeschoss schützt er sich mit *Protection from Evil and Good*, tritt in die Mitte des Spiegelrings und wird vom großen Spiegelwesen schwer getroffen; er verwandelt das Sternbild hinter sich in einen Kelch, heilt sich und Yasheira und setzt sich schließlich die Treppe hinunter ab (Quelle: [[Session 6 - 10.12.2026]]).
+
 ## Bekanntes
 
-Keine weiteren Details bisher bekannt.
+- Druide mit Sternen-Gestalt: Er kann das Sternbild hinter sich in einen Kelch verwandeln, der seine Heilzauber verstärkt (seit Session 6).
+- Beherrscht *Shillelagh*, *Elemental Weapon*, *Cure Wounds* und *Healing Word*.
 
 ## Verknüpfungen
 

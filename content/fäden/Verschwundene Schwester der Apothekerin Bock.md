@@ -13,8 +13,10 @@ related:
   - "[[Raventree]]"
   - "[[Ferncombe]]"
   - "[[Raventree-Anwesen untersuchen (Gefahren und Vermisste)]]"
+  - "[[Gefangene in den Spiegeln des Wintergartens]]"
 sources:
   - "[[Session 5 - 26.11.2026]]"
+  - "[[Session 6 - 10.12.2026]]"
 ---
 
 # Verschwundene Schwester der Apothekerin Bock
@@ -30,6 +32,8 @@ sources:
 ## Hypothesen
 
 - Das Verschwinden liegt lange nach der Katastrophennacht – ob es mit dem Anwesen zusammenhängt, ist offen.
+
+- In [[Session 6 - 10.12.2026]] ruft im Wintergarten von Raventree eine Frau aus einem Spiegel um Hilfe. Ob es sich um die Schwester handeln könnte, ist völlig offen (siehe [[Gefangene in den Spiegeln des Wintergartens]]).
 
 ## Offene Fragen
 

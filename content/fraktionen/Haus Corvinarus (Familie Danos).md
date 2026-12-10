@@ -2,7 +2,7 @@
 type: entity
 title: "Haus Corvinarus (Familie Danos)"
 created: 2026-10-01
-updated: 2026-10-15
+updated: 2026-12-10
 tags:
   - domain/factions
 entity_type: organization
@@ -22,6 +22,7 @@ sources:
   - "[[Session 1 - 17.09.2026]]"
   - "[[Session 3 - 15.10.2026]]"
   - "[[Brief - Darius an seine Tochter]]"
+  - "[[Session 6 - 10.12.2026]]"
 ---
 
 # Haus Corvinarus (Familie Danos)
@@ -29,6 +30,8 @@ sources:
 ## Was sie sind
 
 Reiche, alte Handelsfamilie/Haus mit arkanen Gütern, Sitz in [[Telflamm]] (Thesk). Bekannt für magischen Artefakthandel. Familienname der Herrscherlinie: Danos.
+
+In [[Session 6 - 10.12.2026]] findet die Gruppe in Raventree einen goldenen Siegelring mit dem Baum von Raventree – demselben Siegel, das sie schon vom Handelshaus kennt; [[Yasheira]] trägt ihn seither.
 
 ## Ziele und Interessen
 

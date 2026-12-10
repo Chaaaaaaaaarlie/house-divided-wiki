@@ -17,7 +17,7 @@ tags:
 ## Ferncombe und Umgebung
 
 - [[Ferncombe]] — Dorf nahe Raventree
-- [[Raventree]] — ancestrales Anwesen, seit Session 3 betreten (Vorhalle, Bibliothek, Gästesuite, Salon, Garderobe, Westflur, Herrengemächer und Arbeitszimmer erkundet)
+- [[Raventree]] — ancestrales Anwesen, seit Session 3 betreten (Vorhalle, Bibliothek, Gästesuite, Salon, Garderobe, Westflur, Herrengemächer, Darius' Gemach und Wintergarten im Dachgeschoss erkundet)
 - [[Gasthaus Cait's]] — Gasthaus in Ferncombe
 
 ## Hintergrund

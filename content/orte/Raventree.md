@@ -22,11 +22,14 @@ related:
   - "[[Gelber Schleim (Raventree)]]"
   - "[[Verschlossenes Buch im Arbeitszimmer]]"
   - "[[Verschwundene Schwester der Apothekerin Bock]]"
+  - "[[Spiegelwesen (Raventree)]]"
+  - "[[Gefangene in den Spiegeln des Wintergartens]]"
 sources:
   - "[[Session 1 - 17.09.2026]]"
   - "[[Session 3 - 15.10.2026]]"
   - "[[Session 4 - 05.11.2026]]"
   - "[[Session 5 - 26.11.2026]]"
+  - "[[Session 6 - 10.12.2026]]"
 ---
 
 # Raventree
@@ -76,9 +79,20 @@ In [[Session 5 - 26.11.2026]] gelangt die Gruppe über einen neuen Weg weiter na
 - **Herrengemächer:** verwüstet; ein Teil des Dachs ist eingebrochen, Fliesen sind herausgerissen, ein Teppich liegt beiseitegeworfen, zwischen großen Steinen ein zerschmetterter Wasserspeier. Spuren früherer Sucher; aus einer beschädigten Vitrine stammt ein Zettel. Kein Hinweis auf einen Ritualkreis im Boden, wohl aber Spuren von etwas Ätzendem.
 - **Waschraum:** angrenzend an die Herrengemächer; hier hauste ein [[Gelber Schleim (Raventree)|gelber Schleim]] an Wand und Decke (besiegt). Durch Lücken in der Decke konnte er sich offenbar zwischen den Räumen bewegen.
 - **Arbeitszimmer:** hinter zerbrochenen Türen; staubig, aber beinahe unberührt und penibel geordnet – lederne Schreibunterlage, ein verschlossenes, beschlagenes Buch, Schreibfedern, eine Mappe mit Papieren, Siegellack, Kreide, drei Öllampen für gleichmäßiges Licht, kein Tintenfleck. Laut [[Vellara]] der Arbeitsplatz von jemandem, der sehr gut und möglicherweise magisch schrieb. Siehe [[Verschlossenes Buch im Arbeitszimmer]].
-- **Benachbarter Bereich:** Dort, wo sich [[Kaelen]] aufhält, kommt am Ende der Session Unruhe auf – was dort geschieht, ist offen.
+- **Benachbarter Bereich:** Dort, wo sich [[Kaelen]] aufhält, kommt am Ende der Session Unruhe auf – in Session 6 stellt sich heraus: ein [[Spiegelwesen (Raventree)|Spiegelwesen]] aus der Wand.
 
 Laut Nips, Yasheiras Vertrautem, ist die magische Dunkelheit im Nordwesten eine Tür zu einem gefährlichen Ort – vielleicht nicht der schlimmste Weg, entscheidend sei aber auch der Zeitpunkt.
+
+### Darius' Gemach und Dachgeschoss (Session 6)
+
+In [[Session 6 - 10.12.2026]] durchsucht die Gruppe das unversehrte Gemach neben den Herrengemächern – allem Anschein nach das Zimmer von [[Darius Danos|Darius]] – und steigt ins Dachgeschoss auf (Quelle: [[Session 6 - 10.12.2026]]):
+
+- **Geheimtür:** Im Nebenraum, aus dessen Wand ein [[Spiegelwesen (Raventree)|Spiegelwesen]] hervorbrach, verrieten Ritzen und Luftzug eine Geheimtür ohne magischen Verschluss. Yasheira hat sie aufgeschlagen; dahinter liegt ein noch unerkundeter Gang.
+- **Das Gemach:** ein prächtiges Schlafzimmer mit Schreibtisch, staubig, aber nicht verfallen – eine raumweite Aura aus Bann- und Verwandlungsmagie erhält es; Buch und Mappe auf dem Schreibtisch tragen eigene Erhaltungszauber. Funde: das Forschungsbuch (siehe [[Verschlossenes Buch im Arbeitszimmer]]), in der Mappe das Testament, ein Brief an [[Usk Umberdael|Usk]], eine hastige Notiz und lose Aufzeichnungen (siehe [[Testament finden]]), drei Schlüssel und drei Schreibfedern in den Schubladen. Ein verschlossenes Kabinett mit Glastüren (Kupferschlüssel) enthielt Zauberkomponenten, eine goldene Miniaturtür und die Scherben einer einst sehr wertvollen Kristallkugel. Im Nachttisch: eine alte Spieluhr und ein goldener Siegelring mit dem Baum von Raventree.
+- **Bad:** außerhalb der Schutzmagie; Westwand eingestürzt, gesprungener Marmor, unversehrte Wanne, betäubender süßlicher Duftölgeruch, kein heiler Spiegel. Ein Riss in der Wand dient als Lauschloch in einen etwas abgesackten Nebenraum mit einem Block leerer Pergamente und Pfannen.
+- **Ankleidekammer:** penibel geordnete Kleidung und Roben, ein Schuhregal und zwei Spiegel (West- und Südwand). Aus einem davon griff ein Spiegelwesen an; die Spiegel sind inzwischen von [[Vellara]] verschmutzt.
+- **Wendeltreppe:** hinter einer verschlossenen, nicht verzogenen Tür (keiner der drei Schlüssel passt; Pryce hat sie mit Diebeswerkzeug geöffnet); dunkel, voller Schutt, führt hinauf ins Dachgeschoss und hinab.
+- **Wintergarten (Dachgeschoss):** einst prachtvoll, heute ein Feld aus Glasscherben und Unkraut unter einem rostenden Glas-Eisen-Gerüst. Am Ostende ein Ring aus sechs oder mehr aufeinander gerichteten Spiegeln, dazu zwei Wandspiegel nahe der Tür und ein großer am Boden. Eine Frau und ein Kind scheinen darin gefangen; mehrere Spiegelwesen, darunter ein sehr gefährliches, hausen hier. Die Gruppe musste fliehen – siehe [[Gefangene in den Spiegeln des Wintergartens]].
 
 ### Garten
 
@@ -86,7 +100,7 @@ Die Apothekerin Bock ([[Familie Bock]]) sah bei der Suche nach ihrer verschwunde
 
 ## Bewohner / Anwesende
 
-Seit der Katastrophennacht unbewohnt bis auf mindestens zwei [[Bücherschwarm (Raventree)|Bücherschwärme]] in der Bibliothek, die [[Verfluchte Mäntel (Raventree)|verfluchten Mäntel]] in der Garderobe (besiegt), den Geist von [[Perrius Anmatar]] im Salon, eine ungeklärte Erscheinung im Spiegel der Gästesuite und einen [[Gelber Schleim (Raventree)|gelben Schleim]] im Waschraum der Herrengemächer (besiegt). Im Garten will die Apothekerin Bock nachts blaue Augen gesehen haben. Vor der Katastrophe: Familie Danos und Bedienstete, darunter [[Usk Umberdael|Usk]].
+Seit der Katastrophennacht unbewohnt bis auf mindestens zwei [[Bücherschwarm (Raventree)|Bücherschwärme]] in der Bibliothek, die [[Verfluchte Mäntel (Raventree)|verfluchten Mäntel]] in der Garderobe (besiegt), den Geist von [[Perrius Anmatar]] im Salon, eine ungeklärte Erscheinung im Spiegel der Gästesuite und einen [[Gelber Schleim (Raventree)|gelben Schleim]] im Waschraum der Herrengemächer (besiegt) sowie [[Spiegelwesen (Raventree)|Spiegelwesen]], die in Spiegeln und Wänden hausen – im Wintergarten im Dachgeschoss mehrere, darunter ein sehr gefährliches; dort scheinen auch eine Frau und ein Kind in den Spiegeln gefangen. Im Garten will die Apothekerin Bock nachts blaue Augen gesehen haben. Vor der Katastrophe: Familie Danos und Bedienstete, darunter [[Usk Umberdael|Usk]].
 
 ## Was die Gruppe weiß
 
@@ -108,3 +122,5 @@ Seit der Katastrophennacht unbewohnt bis auf mindestens zwei [[Bücherschwarm (R
 - [[Session 4 - 05.11.2026]]
 - [[Session 5 - 26.11.2026]]
 - [[Verschlossenes Buch im Arbeitszimmer]]
+- [[Session 6 - 10.12.2026]]
+- [[Gefangene in den Spiegeln des Wintergartens]]

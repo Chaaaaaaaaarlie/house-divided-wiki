@@ -13,12 +13,12 @@ tags:
 
 - [[Byscilla Corvinarus-Danos]] — Auftraggeberin, Herrin des Hauses
 - [[Orvinder Danos]] — ihr Mann
-- [[Darius Danos]] — Großvater, verschollener Magier
+- [[Darius Danos]] — Großvater, verschollener Magier; Gemach, Forschungsbuch und Testament in Raventree gefunden (Session 6)
 - [[Ylana]] — Großmutter, verstorben
 - [[Bartram]] — Ehemann von Elscieth, Vater von Byscilla
 - [[Elscieth]] — Mutter, nicht magiebegabt; Smaragdanhänger mit Widmung an sie in Raventree gefunden (Session 4)
 - [[Kryn]] — Onkel, seit der Katastrophe verschwunden
-- [[Usk Umberdael]] — Butler, seit der Katastrophe verschwunden
+- [[Usk Umberdael]] — Butler, seit der Katastrophe verschwunden; Brief an ihn gefunden (Session 6)
 
 ## Die Gruppe (Spielercharaktere)
 

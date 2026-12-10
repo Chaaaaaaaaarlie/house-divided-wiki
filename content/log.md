@@ -7,6 +7,15 @@ updated: 2026-12-10
 
 # Vorgangs-Protokoll
 
+## [2026-12-10] recap | Session 6
+
+- Quelle: Sitzungsnotizen zur sechsten Session; Quellenseite [[Quelle - Session 6 - 10.12.2026]] (Benennung nach Vault-Konvention „Quelle - …").
+- Session-Seite erstellt: [[Session 6 - 10.12.2026]] — Spiegelwesen aus der Wand, Darius' Gemach in Raventree durchsucht (Forschungsbuch über Portale und ein Sanktum, Testament, Brief an Usk, Schlüssel, Komponenten, Siegelring), Spiegelwesen in Pryces Gestalt in der Ankleidekammer, Nips verhandelt im Namen von Wustholas um das Buch, Rückzug aus dem Spiegel-Wintergarten im Dachgeschoss.
+- Neue Seiten: [[Spiegelwesen (Raventree)]] (Kreatur), [[Gefangene in den Spiegeln des Wintergartens]] (Faden).
+- Aktualisiert: [[Raventree]] (neuer Abschnitt Darius' Gemach und Dachgeschoss), [[Darius Danos]], [[Kryn]], [[Usk Umberdael]], [[Haus Corvinarus (Familie Danos)]], [[Der elegante Mann (Patron)]], [[Kaelen]], [[Vellara]], [[Yasheira]], [[Percival (Pryce)]], [[Verschlossenes Buch im Arbeitszimmer]], [[Testament finden]], [[Yasheiras Pakt mit dem Imp klären]], [[Nips und Yasheiras Maus-Zusammenhang klären]], [[Teleportationskreis in Raventree erforschen]], [[Identität des Traum-Patrons klären]], [[Raventree-Anwesen untersuchen (Gefahren und Vermisste)]], [[Schicksal von Usk und Kryn klären]], [[Verschwundene Schwester der Apothekerin Bock]], [[Session 5 - 26.11.2026]] (Folgelink).
+- `wiki/index.md`, `wiki/overview.md`, `wiki/hot.md`, Ordner-Übersichten (Sessions, Quellen, Figuren, Orte, Kreaturen, Fäden) und `Willkommen.md` aktualisiert.
+- Kernaussage: Das Testament ist gefunden, doch Nips stellt seine Gültigkeit in Frage; Darius' Forschung zu Portalen und einem Sanktum rückt ins Zentrum, und mit den Spiegelwesen hat die Warnung des eleganten Mannes ein Gesicht bekommen.
+
 ## [2026-12-10] recap | Session 5
 
 - Quelle: Spielerjournal zur fünften Session aus Yasheiras Sicht, mit drei Bildern; Quellenseite [[Quelle - Session 5 - 26.11.2026]].
