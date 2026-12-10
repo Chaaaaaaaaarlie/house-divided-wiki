@@ -2,7 +2,7 @@
 type: meta
 title: "Figuren-Übersicht"
 created: 2026-10-01
-updated: 2026-11-05
+updated: 2026-12-10
 tags:
   - domain/characters
 ---
@@ -38,7 +38,9 @@ tags:
 - [[Franklin & Franklin]] — Händler/Zimmerei
 - [[Noven Karlin]] — überlebender Bediensteter von Raventree
 - [[Skipper]] — Anführer der Kobold-Fischer
-- [[Familie Bock]] — Apotheker-Familie
+- [[Familie Bock]] — Apotheker-Familie; Schwester der Apothekerin seit fast vier Jahren verschwunden
+- [[Liliana (Schmiedin)]] — Schmiedin, nur gegen Vorkasse
+- [[Byscillas elfischer Abgesandter]] — wartet bis zu Byscillas Ankunft im Dorf
 
 ## Unbekannte / Mysteriöse Figuren
 

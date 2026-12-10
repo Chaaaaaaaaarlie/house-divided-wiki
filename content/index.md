@@ -2,7 +2,7 @@
 type: meta
 title: "Wiki Index"
 created: 2026-10-01
-updated: 2026-11-05
+updated: 2026-12-10
 ---
 
 # Wiki Index
@@ -20,6 +20,7 @@ updated: 2026-11-05
 - [[Session 2 - 01.10.2026]] — Usk/Villa-Faden weiterverfolgt, Hinweise auf Ausrüstungshandel aus der Villa
 - [[Session 3 - 15.10.2026]] — Anwesen Raventree betreten, Bibliothek erkundet, Teleportationskreis entdeckt
 - [[Session 4 - 05.11.2026]] — Gästesuite, Salon und Garderobe in Raventree: verrußter Spiegel, Geist von Perrius Anmatar, verfluchte Mäntel, Anhänger für Elscieth
+- [[Session 5 - 26.11.2026]] — Zwischenbericht und erster Lohn, Kobolde räumen den Weg frei, Apothekerin Bock vermisst ihre Schwester; in Raventree durch den Westflur ins Obergeschoss, gelber Schleim besiegt, verschlossenes Buch im Arbeitszimmer
 
 ## Figuren
 
@@ -44,6 +45,8 @@ updated: 2026-11-05
 - [[Skipper]] — Anführer der Kobold-Fischer
 - [[Familie Bock]] — Apotheker-Familie
 - [[Der elegante Mann (Patron)]] — Traum-Patron, Identität unbekannt
+- [[Byscillas elfischer Abgesandter]] — Abgesandter/Wache Byscillas, wartet in Ferncombe (seit Session 5)
+- [[Liliana (Schmiedin)]] — Schmiedin in Ferncombe, nur gegen Vorkasse (seit Session 5)
 - [[Perrius Anmatar]] — letzter Gast im Gästebuch von Raventree, Adelshaus Anmatar; als Geist im Salon angetroffen (Session 4)
 
 ## Orte
@@ -52,7 +55,7 @@ updated: 2026-11-05
 - [[Telflamm]] — Stadt, Sitz von Haus Corvinarus
 - [[Corvinarus-Anwesen (Telflamm)]] — aktueller Stadtwohnsitz der Familie
 - [[Ferncombe]] — Dorf nahe Raventree
-- [[Raventree]] — ancestrales Anwesen, seit Session 3 betreten (Vorhalle, Bibliothek, Gästesuite, Salon und Garderobe erkundet)
+- [[Raventree]] — ancestrales Anwesen, seit Session 3 betreten (Vorhalle, Bibliothek, Gästesuite, Salon, Garderobe, Westflur, Herrengemächer und Arbeitszimmer erkundet)
 - [[Gasthaus Cait's]] — Gasthaus in Ferncombe
 - [[Rashem]] — Region im Süden, Verdacht auf Schmuggel
 
@@ -64,7 +67,7 @@ updated: 2026-11-05
 ## Fäden
 
 - [[fäden/_index|Fäden-Übersicht]]
-- [[Raventree-Anwesen untersuchen (Gefahren und Vermisste)]] — Hauptauftrag; seit Session 4: Gästesuite, Salon, magische Dunkelheit im Nordwesten, Spuren früherer Besucher
+- [[Raventree-Anwesen untersuchen (Gefahren und Vermisste)]] — Hauptauftrag; seit Session 5: erster Lohn, Obergeschoss über den Westflur erreicht
 - [[Testament finden]]
 - [[Schicksal von Usk und Kryn klären]]
 - [[Identität des Traum-Patrons klären]] — seit Session 4: verrußter Spiegel in der Gästesuite von Raventree
@@ -72,12 +75,16 @@ updated: 2026-11-05
 - [[Besuch beim Bürgermeister (nächster Schritt)]] — unmittelbarer nächster Schritt
 - [[Teleportationskreis in Raventree erforschen]] — neu seit Session 3
 - [[Yasheiras Pakt mit dem Imp klären]] — neu seit Session 3
+- [[Verschlossenes Buch im Arbeitszimmer]] — neu seit Session 5
+- [[Verschwundene Schwester der Apothekerin Bock]] — neu seit Session 5
+- [[Weg nach Raventree freimachen]] — Kobolde räumen den Pfad (seit Session 5)
 
 ## Kreaturen
 
 - [[kreaturen/_index|Kreaturen-Übersicht]]
 - [[Bücherschwarm (Raventree)]] — animierte Bücher in der Bibliothek von Raventree
 - [[Verfluchte Mäntel (Raventree)]] — verfluchte Mäntel in der Garderobe neben dem Salon von Raventree
+- [[Gelber Schleim (Raventree)]] — ätzender Schleim im Waschraum der Herrengemächer (Session 5)
 
 ## Quellen
 
@@ -86,6 +93,7 @@ updated: 2026-11-05
 - [[Quelle - Session 2 - 01.10.2026]] — Notizen zu Session 2
 - [[Quelle - Session 3 - 15.10.2026]] — Notizen zu Session 3
 - [[Quelle - Session 4 - 05.11.2026]] — Notizen zu Session 4
+- [[Quelle - Session 5 - 26.11.2026]] — Spielerjournal aus Yasheiras Sicht zu Session 5
 - [[Brief - Darius an seine Tochter]] — in Raventree gefundener Brief von Darius (Handout)
 
 ## Noch leer (werden bei Bedarf befüllt)

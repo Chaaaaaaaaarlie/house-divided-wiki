@@ -2,7 +2,7 @@
 type: entity
 title: "Raventree"
 created: 2026-10-01
-updated: 2026-11-05
+updated: 2026-12-10
 tags:
   - domain/locations
 entity_type: place
@@ -19,10 +19,14 @@ related:
   - "[[Bücherschwarm (Raventree)]]"
   - "[[Verfluchte Mäntel (Raventree)]]"
   - "[[Elscieth]]"
+  - "[[Gelber Schleim (Raventree)]]"
+  - "[[Verschlossenes Buch im Arbeitszimmer]]"
+  - "[[Verschwundene Schwester der Apothekerin Bock]]"
 sources:
   - "[[Session 1 - 17.09.2026]]"
   - "[[Session 3 - 15.10.2026]]"
   - "[[Session 4 - 05.11.2026]]"
+  - "[[Session 5 - 26.11.2026]]"
 ---
 
 # Raventree
@@ -63,9 +67,26 @@ In [[Session 4 - 05.11.2026]] erkundet die Gruppe vom Balkon über der Vorhalle 
 
 Die Gruppe beschließt, keinesfalls im Anwesen zu übernachten, und schlägt auf dem Rückweg den zugewucherten Pfad nach Ferncombe teilweise frei.
 
+### Obergeschoss: Westflur, Herrengemächer und Arbeitszimmer (Session 5)
+
+In [[Session 5 - 26.11.2026]] gelangt die Gruppe über einen neuen Weg weiter nach oben (Quelle: [[Session 5 - 26.11.2026]]):
+
+- **Eingestürzter Westflur:** voller Schutt und morscher Balken, jeder Schritt kann etwas ins Rutschen bringen. [[Percival (Pryce)|Percival]] klettert an der Wand hoch und sichert der Gruppe einen Zugang zum festen Boden darüber.
+- **Treppenabsatz:** Der Teppich ist von einer weichen Schimmelschicht überzogen. An schweren Doppeltüren hat sich schon jemand vergeblich versucht; an anderer Stelle wurde stattdessen die Wand daneben durchbrochen. Ein weiterer staubiger Spiegel hängt hier – die Gruppe hat ihn zur Wand gedreht.
+- **Herrengemächer:** verwüstet; ein Teil des Dachs ist eingebrochen, Fliesen sind herausgerissen, ein Teppich liegt beiseitegeworfen, zwischen großen Steinen ein zerschmetterter Wasserspeier. Spuren früherer Sucher; aus einer beschädigten Vitrine stammt ein Zettel. Kein Hinweis auf einen Ritualkreis im Boden, wohl aber Spuren von etwas Ätzendem.
+- **Waschraum:** angrenzend an die Herrengemächer; hier hauste ein [[Gelber Schleim (Raventree)|gelber Schleim]] an Wand und Decke (besiegt). Durch Lücken in der Decke konnte er sich offenbar zwischen den Räumen bewegen.
+- **Arbeitszimmer:** hinter zerbrochenen Türen; staubig, aber beinahe unberührt und penibel geordnet – lederne Schreibunterlage, ein verschlossenes, beschlagenes Buch, Schreibfedern, eine Mappe mit Papieren, Siegellack, Kreide, drei Öllampen für gleichmäßiges Licht, kein Tintenfleck. Laut [[Vellara]] der Arbeitsplatz von jemandem, der sehr gut und möglicherweise magisch schrieb. Siehe [[Verschlossenes Buch im Arbeitszimmer]].
+- **Benachbarter Bereich:** Dort, wo sich [[Kaelen]] aufhält, kommt am Ende der Session Unruhe auf – was dort geschieht, ist offen.
+
+Laut Nips, Yasheiras Vertrautem, ist die magische Dunkelheit im Nordwesten eine Tür zu einem gefährlichen Ort – vielleicht nicht der schlimmste Weg, entscheidend sei aber auch der Zeitpunkt.
+
+### Garten
+
+Die Apothekerin Bock ([[Familie Bock]]) sah bei der Suche nach ihrer verschwundenen Schwester nachts im Garten von Raventree blaue Augen und lief davon. Nördlich des Anwesens, in Richtung der Berge, liegt ein See. Siehe [[Verschwundene Schwester der Apothekerin Bock]].
+
 ## Bewohner / Anwesende
 
-Seit der Katastrophennacht unbewohnt bis auf mindestens zwei [[Bücherschwarm (Raventree)|Bücherschwärme]] in der Bibliothek, die [[Verfluchte Mäntel (Raventree)|verfluchten Mäntel]] in der Garderobe (besiegt), den Geist von [[Perrius Anmatar]] im Salon und eine ungeklärte Erscheinung im Spiegel der Gästesuite. Vor der Katastrophe: Familie Danos und Bedienstete, darunter [[Usk Umberdael|Usk]].
+Seit der Katastrophennacht unbewohnt bis auf mindestens zwei [[Bücherschwarm (Raventree)|Bücherschwärme]] in der Bibliothek, die [[Verfluchte Mäntel (Raventree)|verfluchten Mäntel]] in der Garderobe (besiegt), den Geist von [[Perrius Anmatar]] im Salon, eine ungeklärte Erscheinung im Spiegel der Gästesuite und einen [[Gelber Schleim (Raventree)|gelben Schleim]] im Waschraum der Herrengemächer (besiegt). Im Garten will die Apothekerin Bock nachts blaue Augen gesehen haben. Vor der Katastrophe: Familie Danos und Bedienstete, darunter [[Usk Umberdael|Usk]].
 
 ## Was die Gruppe weiß
 
@@ -75,6 +96,8 @@ Seit der Katastrophennacht unbewohnt bis auf mindestens zwei [[Bücherschwarm (R
 
 **Auftrag der Gruppe:** Das Anwesen auf Gefahren und Vermisste untersuchen, das Testament finden und Hinweise zum Schicksal der Familie sammeln.
 
+**Anreise:** Der Fußweg von Ferncombe dauert rund vier Stunden; die Kobolde um [[Skipper]] räumen ihn seit Session 5 frei (siehe [[Weg nach Raventree freimachen]]).
+
 ## Verknüpfungen
 
 - [[orte/_index|Orte-Übersicht]]
@@ -83,3 +106,5 @@ Seit der Katastrophennacht unbewohnt bis auf mindestens zwei [[Bücherschwarm (R
 - [[Teleportationskreis in Raventree erforschen]]
 - [[Haus Corvinarus (Familie Danos)]]
 - [[Session 4 - 05.11.2026]]
+- [[Session 5 - 26.11.2026]]
+- [[Verschlossenes Buch im Arbeitszimmer]]

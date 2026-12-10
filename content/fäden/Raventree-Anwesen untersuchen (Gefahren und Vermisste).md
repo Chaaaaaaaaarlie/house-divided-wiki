@@ -2,7 +2,7 @@
 type: concept
 title: "Raventree-Anwesen untersuchen (Gefahren und Vermisste)"
 created: 2026-10-01
-updated: 2026-11-05
+updated: 2026-12-10
 tags:
   - domain/threads
 status: open
@@ -13,10 +13,15 @@ related:
   - "[[Byscilla Corvinarus-Danos]]"
   - "[[Verfluchte Mäntel (Raventree)]]"
   - "[[Perrius Anmatar]]"
+  - "[[Gelber Schleim (Raventree)]]"
+  - "[[Byscillas elfischer Abgesandter]]"
+  - "[[Verschwundene Schwester der Apothekerin Bock]]"
+  - "[[Verschlossenes Buch im Arbeitszimmer]]"
 sources:
   - "[[Session 1 - 17.09.2026]]"
   - "[[Session 3 - 15.10.2026]]"
   - "[[Session 4 - 05.11.2026]]"
+  - "[[Session 5 - 26.11.2026]]"
 ---
 
 # Raventree-Anwesen untersuchen (Gefahren und Vermisste)
@@ -32,6 +37,10 @@ sources:
 - In [[Session 4 - 05.11.2026]] erkundet die Gruppe vom Balkon über der Vorhalle aus weitere Räume: eine gemiedene magische Dunkelheit im Nordwesten, eine von innen versperrte Tür zu einer großen Gästesuite, die die Gruppe schließlich von unten per Kletterausrüstung erreicht, einen verrußten Spiegel im Badezimmer der Suite, eine verborgene Treppe hinab in einen Salon mit dem maskierten Geist von [[Perrius Anmatar]], der Tee trinkend auf die Familie Corvinarus wartet, [[Verfluchte Mäntel (Raventree)|verfluchte Mäntel]] in der Garderobe und im Ankleidezimmer einen Smaragdanhänger mit einer Widmung an [[Elscieth]], ein Geschenk ihres Ehemanns [[Bartram]], den die Gruppe mitnimmt. Übernachtet wird bewusst nicht im Anwesen; der Pfad nach Ferncombe ist teilweise freigeschlagen.
 - Erster Vermisster gefunden – wenn auch nur als Geist: Im Salon begegnet die Gruppe offenbar [[Perrius Anmatar]], dem letzten Gast im Gästebuch.
 - Spuren früherer Besucher: Die von innen verbarrikadierte Tür der Gästesuite, dort zurückgelassene Kleidungsstücke und der absichtlich verrußte Spiegel deuten darauf hin, dass sich vor der Gruppe schon jemand in der Suite aufgehalten und womöglich verschanzt hat.
+- In [[Session 5 - 26.11.2026]] erhält die Gruppe von [[Byscillas elfischer Abgesandter|Byscillas elfischem Abgesandten]] die erste Gefahrenzulage: fünfzig Gold, je fünfundzwanzig für Bücherschwärme und Mäntel. Weitere Zahlungen bleiben offen, solange die Villa nicht gesichert ist. Der Brief aus der Bibliothek ist noch nicht übergeben, der Smaragdanhänger bleibt bei der Gruppe. Byscilla will in etwa zwei Wochen selbst nach Ferncombe kommen.
+- Nips' Hinweis zur magischen Dunkelheit: eine Tür zu einem gefährlichen Ort, vielleicht nicht der schlimmste Weg; entscheidend sei auch der Zeitpunkt.
+- Über den eingestürzten Westflur erreicht die Gruppe das Obergeschoss: Spuren früherer Sucher an Doppeltüren, Wand und Vitrine, verwüstete Herrengemächer, ein besiegter [[Gelber Schleim (Raventree)|gelber Schleim]] im Waschraum und ein unberührtes Arbeitszimmer mit einem verschlossenen Buch (siehe [[Verschlossenes Buch im Arbeitszimmer]]). Die Session endet mit Unruhe im Bereich neben dem Arbeitszimmer, wo sich [[Kaelen]] aufhält.
+- Neue Vermisste außerhalb der Katastrophennacht: die Schwester der Apothekerin Bock, verschwunden vor fast vier Jahren nahe einem See nördlich des Anwesens; die Apothekerin sah im Garten nachts blaue Augen (siehe [[Verschwundene Schwester der Apothekerin Bock]]).
 
 ## Hypothesen
 
@@ -48,6 +57,9 @@ sources:
 - Wer hat sich in der Gästesuite verbarrikadiert, und was ist aus diesen Leuten geworden?
 - Was zeigt sich im verrußten Spiegel?
 - Was weiß der Geist von Perrius Anmatar über die Katastrophennacht – und gibt es weitere Geister im Haus?
+- Was geschieht im Bereich neben dem Arbeitszimmer bei Kaelen?
+- Wann wäre der richtige Zeitpunkt, die Dunkelheit zu durchschreiten?
+- Was sind die blauen Augen im Garten?
 
 ## Verknüpfungen
 

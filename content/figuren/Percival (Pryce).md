@@ -2,7 +2,7 @@
 type: entity
 title: "Percival (\"Pryce\")"
 created: 2026-10-01
-updated: 2026-11-05
+updated: 2026-12-10
 tags:
   - domain/characters
 entity_type: person
@@ -13,11 +13,14 @@ related:
   - "[[Vellara]]"
   - "[[Mindy]]"
   - "[[Raventree]]"
+  - "[[Gelber Schleim (Raventree)]]"
+  - "[[Byscillas elfischer Abgesandter]]"
 sources:
   - "[[Session 1 - 17.09.2026]]"
   - "[[Session 2 - 01.10.2026]]"
   - "[[Session 3 - 15.10.2026]]"
   - "[[Session 4 - 05.11.2026]]"
+  - "[[Session 5 - 26.11.2026]]"
 ---
 
 # Percival ("Pryce")
@@ -37,6 +40,8 @@ In [[Session 2 - 01.10.2026]] stellt er sich einer neuen Partei als „Percival 
 In [[Session 3 - 15.10.2026]] liefert er sich beim Morgentraining der Dorfmiliz von Ferncombe ein freundschaftliches Kräftemessen mit deren drachengeborenem Ausbilder. In der Bibliothek von Raventree knackt er mit seinem Dietrich eine zuvor von Kaelen magisch wiederhergestellte Vitrine und findet darin drei arkane Schriftrollen; außerdem entdeckt er einen silbernen Brieföffner mit den Initialen „D.C." und einen Brief an Darius. Kämpft mit Armbrust und gezielten Treffern gegen die Bücherschwärme der Bibliothek.
 
 In [[Session 4 - 05.11.2026]] untersucht er in Raventree die von innen versperrte Balkontür mit seinen Dietrichen und versucht vergeblich, sie mit Goliath-Kraft aufzudrücken. Beim Blick über eine Schwelle stürzt er rund zwanzig Fuß tief, klettert danach mit seiner Kletterausrüstung zu einer höher gelegenen Tür in die Gästesuite hinauf und befestigt ein Seil für die Gruppe; anschließend sichert er mit seiner schweren Armbrust. Vor dem Spiegel im Badezimmer steht er schützend hinter [[Vellara]] und befragt das Spiegelbild. Er öffnet die verborgene Treppe hinab in den Salon und begegnet dem Geist von [[Perrius Anmatar]] mit ausgesuchter Höflichkeit. Im Kampf gegen die [[Verfluchte Mäntel (Raventree)|verfluchten Mäntel]] setzt er Netz und Krummsäbel ein und versucht, einen Mantel von [[Yasheira]] wegzureißen. Im Ankleidezimmer der Suite findet er mit Vellaras Hilfe einen Smaragdanhänger mit einer Widmung an [[Elscieth]]. Er reicht seinen verzauberten Dolch zur Identifikation weiter, plädiert dafür, nicht im Anwesen zu schlafen, und schlägt auf dem Rückweg den Pfad frei. Beim Abendessen erinnert er die Gruppe daran, dass [[Perrius Anmatar]] der letzte Gast im Gästebuch war (Quelle: [[Session 4 - 05.11.2026]]).
+
+In [[Session 5 - 26.11.2026]] erstattet er [[Byscillas elfischer Abgesandter|Byscillas Abgesandtem]] Bericht über Bücherschwärme und Mäntel. In Raventree leuchtet er den eingestürzten Westflur zunächst mit seiner Laterne von der Tür aus aus, klettert dann an der Wand hoch und sichert der Gruppe einen Zugang ins Obergeschoss. Er prüft seinen eigenen Handspiegel (zunächst unauffällig) und hält den [[Gelber Schleim (Raventree)|gelben Schleim]] mit der schweren Armbrust auf Abstand.
 
 ## Verknüpfungen
 

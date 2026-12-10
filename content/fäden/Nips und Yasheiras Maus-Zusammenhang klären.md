@@ -2,7 +2,7 @@
 type: concept
 title: "Nips und Yasheiras Maus-Zusammenhang klären"
 created: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-10
 tags:
   - domain/threads
 status: open
@@ -11,8 +11,10 @@ first_appearance: "[[Session 1 - 17.09.2026]]"
 related:
   - "[[Yasheira]]"
   - "[[Rhaelis]]"
+  - "[[Yasheiras Pakt mit dem Imp klären]]"
 sources:
   - "[[Session 1 - 17.09.2026]]"
+  - "[[Session 5 - 26.11.2026]]"
 ---
 
 # Nips und Yasheiras Maus-Zusammenhang klären
@@ -21,6 +23,7 @@ sources:
 
 - Während der Reise nach Ferncombe erschien ein unsichtbarer Raben-Familiar namens Nips, der versuchte, mit [[Rhaelis|Rhaelis']] Falken Sahim Kontakt aufzunehmen.
 - [[Yasheira]] hat einen Maus-Begleiter.
+- In [[Session 5 - 26.11.2026]] bezeichnet Yasheira Nips in ihrem Journal als ihren eigenen Vertrauten: Sie kann sich seine Augen leihen, um die Umgebung zu erkunden, und er unterstützt sie im Kampf. Er äußert sich zur Spiegel-Begegnung aus [[Session 4 - 05.11.2026|Session 4]] und gibt einen Hinweis zur magischen Dunkelheit in Raventree.
 
 ## Hypothesen
 
@@ -29,7 +32,7 @@ sources:
 ## Offene Fragen
 
 - Sind Nips und die Maus identisch?
-- Wessen Familiar ist Nips, falls nicht Yasheiras?
+- Ist Nips derselbe spöttische Vertraute, der sich in Session 3 in der Bibliothek zeigte?
 
 ## Verknüpfungen
 

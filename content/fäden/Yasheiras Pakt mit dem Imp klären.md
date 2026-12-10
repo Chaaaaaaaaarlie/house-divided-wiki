@@ -2,7 +2,7 @@
 type: concept
 title: "Yasheiras Pakt mit dem Imp klären"
 created: 2026-10-15
-updated: 2026-11-05
+updated: 2026-12-10
 tags:
   - domain/threads
 status: open
@@ -15,6 +15,7 @@ related:
 sources:
   - "[[Session 3 - 15.10.2026]]"
   - "[[Session 4 - 05.11.2026]]"
+  - "[[Session 5 - 26.11.2026]]"
 ---
 
 # Yasheiras Pakt mit dem Imp klären
@@ -26,6 +27,7 @@ sources:
 - Gegenüber [[Vellara]] deutet er eine unbeglichene Schuld an und wirft beiläufig eine unheilvolle Bemerkung über die Lebenserwartung von Gnomen ein.
 
 - In [[Session 4 - 05.11.2026]] fragt [[Percival (Pryce)|Percival]] den Vertrauten höflich, was geschehen wäre, hätte die Gruppe den Spiegel im Badezimmer der Gästesuite von Raventree zerstört.
+- In [[Session 5 - 26.11.2026]] führt Yasheira ihre beschworene Paktklinge in Rapierform; ihr Vertrauter Nips unterstützt sie im Kampf und leiht ihr seine Augen.
 
 ## Hypothesen
 

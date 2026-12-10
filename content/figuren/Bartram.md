@@ -2,7 +2,7 @@
 type: entity
 title: "Bartram"
 created: 2026-10-15
-updated: 2026-11-05
+updated: 2026-12-10
 tags:
   - domain/characters
 entity_type: person
@@ -14,9 +14,11 @@ related:
   - "[[Byscilla Corvinarus-Danos]]"
   - "[[Darius Danos]]"
   - "[[Raventree]]"
+  - "[[Byscillas elfischer Abgesandter]]"
 sources:
   - "[[Brief - Darius an seine Tochter]]"
   - "[[Session 4 - 05.11.2026]]"
+  - "[[Session 5 - 26.11.2026]]"
 ---
 
 # Bartram
@@ -34,6 +36,7 @@ In [[Session 4 - 05.11.2026]] findet die Gruppe im Ankleidezimmer der Gästesuit
 ## Bekanntes
 
 - Schenkte [[Elscieth]] den in [[Session 4 - 05.11.2026]] gefundenen Smaragdanhänger; der Anhänger selbst trägt weder seinen Namen noch eine Initiale.
+- Laut [[Byscillas elfischer Abgesandter|Byscillas elfischem Abgesandten]] war der Anhänger ein **Verlobungsgeschenk** Bartrams an Elscieth ([[Session 5 - 26.11.2026]]). Die Gruppe behält ihn vorerst.
 
 > [!gap] Ob Bartram an dem Fest teilnahm und was aus ihm wurde, ist unbekannt.
 

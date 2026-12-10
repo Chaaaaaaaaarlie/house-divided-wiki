@@ -2,10 +2,19 @@
 type: meta
 title: "Vorgangs-Protokoll"
 created: 2026-10-01
-updated: 2026-11-05
+updated: 2026-12-10
 ---
 
 # Vorgangs-Protokoll
+
+## [2026-12-10] recap | Session 5
+
+- Quelle: Spielerjournal zur fünften Session aus Yasheiras Sicht, mit drei Bildern; Quellenseite [[Quelle - Session 5 - 26.11.2026]].
+- Session-Seite erstellt: [[Session 5 - 26.11.2026]] — erster Zwischenbericht und fünfzig Gold Lohn, Kobolde räumen den Weg nach Raventree frei, Schuldschein-Ärger mit der Schmiedin, Besuch in der Apotheke; in Raventree durch den eingestürzten Westflur ins Obergeschoss, Kampf gegen einen gelben Schleim, verschlossenes Buch im Arbeitszimmer; Session endet offen.
+- Neue Seiten: [[Byscillas elfischer Abgesandter]], [[Liliana (Schmiedin)]] (Figuren), [[Gelber Schleim (Raventree)]] (Kreatur), [[Verschwundene Schwester der Apothekerin Bock]], [[Verschlossenes Buch im Arbeitszimmer]], [[Weg nach Raventree freimachen]] (Fäden).
+- Aktualisiert: [[Raventree]] (neuer Abschnitt Obergeschoss und Garten), [[Ferncombe]], [[Gasthaus Cait's]], [[Byscilla Corvinarus-Danos]], [[Elscieth]], [[Bartram]], [[Familie Bock]], [[Skipper]], [[Franklin & Franklin]], [[Yasheira]], [[Kaelen]], [[Vellara]], [[Percival (Pryce)]], [[Raventree-Anwesen untersuchen (Gefahren und Vermisste)]], [[Testament finden]], [[Nips und Yasheiras Maus-Zusammenhang klären]], [[Identität des Traum-Patrons klären]], [[Yasheiras Pakt mit dem Imp klären]].
+- `wiki/index.md`, `wiki/overview.md`, `wiki/hot.md`, Ordner-Übersichten (Sessions, Quellen, Figuren, Orte, Kreaturen, Fäden) und `Willkommen.md` aktualisiert.
+- Kernaussage: Die Gruppe wird erstmals entlohnt und erfährt, dass der Smaragdanhänger ein Verlobungsgeschenk war; mit der Schwester der Apothekerin taucht eine Vermisste jüngeren Datums auf, und im Obergeschoss von Raventree rückt ein unberührtes Arbeitszimmer mit verschlossenem Buch in den Fokus.
 
 ## [2026-11-05] korrektur | Session 4
 
